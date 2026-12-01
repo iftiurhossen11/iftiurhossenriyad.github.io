@@ -5,7 +5,7 @@ const achievementsData = {
     { badgeKey: 'achievement_academic_badge', titleKey: 'achievement_academic_title', organization: 'UFTB', descriptionKey: 'achievement_academic_desc' }
   ],
   leadership: [
-    { titleKey: 'leadership_founder_title', descriptionKey: 'leadership_founder_desc' },
+    { titleKey: 'leadership_project_title', descriptionKey: 'leadership_project_desc' },
     { titleKey: 'leadership_team_title', descriptionKey: 'leadership_team_desc' },
     { titleKey: 'leadership_mentorship_title', descriptionKey: 'leadership_mentorship_desc' }
   ]

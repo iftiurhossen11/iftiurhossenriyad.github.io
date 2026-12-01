@@ -517,14 +517,14 @@ const postsData = {
     publishedAt: '2026-09-18T09:15:00+06:00',
     category: 'technical',
     author: 'Md Iftiur Hossen Riyad',
-    excerpt: 'From a curious student to Founder of MyGenie — the tools, mindset, and lessons that shaped my path into offensive and defensive security research.',
+    excerpt: 'From a curious student to a MyGenie project contributor — the tools, mindset, and lessons that shaped my path into offensive and defensive security research.',
     localized: {
       bn: {
         author: 'মোঃ ইফতিউর হোসেন রিয়াদ',
         title: 'সাইবার নিরাপত্তায় আমার পথচলা',
-        excerpt: 'কৌতূহলী শিক্ষার্থী থেকে MyGenie-এর প্রতিষ্ঠাতা—যে অনুশীলন, মানসিকতা ও শিক্ষা আমাকে নিরাপত্তা গবেষণায় এগিয়ে নিয়েছে।',
+        excerpt: 'কৌতূহলী শিক্ষার্থী থেকে MyGenie প্রকল্পের অংশগ্রহণকারী—যে অনুশীলন, মানসিকতা ও শিক্ষা আমাকে নিরাপত্তা গবেষণায় এগিয়ে নিয়েছে।',
         content: `
-          <p>সিস্টেম কীভাবে ভেঙে পড়ে—এই কৌতূহল থেকেই সাইবার নিরাপত্তায় আমার আগ্রহের শুরু। আজ আমি Cyber Security Engineering-এর শিক্ষার্থী এবং MyGenie-এর প্রতিষ্ঠাতা ও CEO।</p>
+          <p>সিস্টেম কীভাবে ভেঙে পড়ে—এই কৌতূহল থেকেই সাইবার নিরাপত্তায় আমার আগ্রহের শুরু। আজ আমি Cyber Security Engineering-এর শিক্ষার্থী এবং MyGenie প্রকল্পের একজন অংশগ্রহণকারী।</p>
           <h2>শুরুর দিনগুলো</h2>
           <p>একটি সাধারণ প্রশ্ন ছিল: হ্যাকাররা সিস্টেমে ঢোকে কীভাবে? সেই প্রশ্ন আমাকে TryHackMe, পরে Hack The Box এবং শেষ পর্যন্ত একটি পূর্ণাঙ্গ degree program-এর দিকে নিয়ে যায়।</p>
           <h2>কাজ করতে করেই শেখা</h2>
@@ -541,12 +541,12 @@ const postsData = {
             <li>কৌতূহলী থাকা, দাবি যাচাই করা এবং prototype-এর সীমা সম্পর্কে সৎ থাকা।</li>
           </ul>
           <h2>সামনের পথ</h2>
-          <p>শিক্ষার্থী হিসেবে এবং MyGenie-এর প্রতিষ্ঠাতা হিসেবে কাজ আমাকে নিরাপত্তা সম্পর্কে ভাবতে শেখাচ্ছে: কার্যকর প্রযুক্তি হওয়া উচিত চিন্তাপূর্ণভাবে নকশা করা, বোধগম্য ও দায়িত্বশীল। আমি এখনও শিখছি—এই চলমান শেখাটাই ক্ষেত্রটিকে আমার কাছে আকর্ষণীয় করে তোলে।</p>
+          <p>শিক্ষার্থী হিসেবে এবং MyGenie প্রকল্পে অংশগ্রহণ করে কাজ আমাকে নিরাপত্তা সম্পর্কে ভাবতে শেখাচ্ছে: কার্যকর প্রযুক্তি হওয়া উচিত চিন্তাপূর্ণভাবে নকশা করা, বোধগম্য ও দায়িত্বশীল। আমি এখনও শিখছি—এই চলমান শেখাটাই ক্ষেত্রটিকে আমার কাছে আকর্ষণীয় করে তোলে।</p>
         `
       }
     },
     content: `
-      <p>My journey into cybersecurity started with curiosity about how systems break. Today, I'm a Cyber Security Engineering undergraduate and Founder of MyGenie.</p>
+      <p>My journey into cybersecurity started with curiosity about how systems break. Today, I'm a Cyber Security Engineering undergraduate and a contributor to the MyGenie project.</p>
       <h2>The Beginning</h2>
       <p>It started with a simple question: how do hackers get in? That question led me to TryHackMe, then Hack The Box, then a full degree program.</p>
       <h2>Learning by doing</h2>
@@ -563,7 +563,7 @@ const postsData = {
         <li>Stay curious, verify claims, and be honest about what a prototype can do.</li>
       </ul>
       <h2>Looking ahead</h2>
-      <p>My work as a student and as Founder of MyGenie continues to shape how I think about security: useful technology should be thoughtfully designed, understandable, and responsible. I am still learning, and that ongoing process is what makes the field compelling to me.</p>
+      <p>My work as a student and as a MyGenie project contributor continues to shape how I think about security: useful technology should be thoughtfully designed, understandable, and responsible. I am still learning, and that ongoing process is what makes the field compelling to me.</p>
     `
   },
   'poetry-1': {

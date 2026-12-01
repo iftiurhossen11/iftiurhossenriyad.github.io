@@ -1697,7 +1697,7 @@
       { text: 'Md Iftiur Hossen Riyad', cls: 'success' },
       { text: '═══════════════════════════════════════', cls: 'info' },
       { text: 'Cyber Security Engineering Undergraduate @ UFTB', cls: '' },
-      { text: 'Founder & CEO @ MyGenie', cls: '' },
+      { text: 'MyGenie Project — AI, Product & Security Contributor', cls: '' },
       { text: 'Security Researcher & Tech Innovator', cls: '' },
       { text: '', cls: '' },
       { text: `Location : ${typeof socialData !== 'undefined' ? socialData.contact.find((item) => item.type === 'location')?.value || '' : ''}`, cls: 'muted' },
@@ -1713,8 +1713,7 @@
       { text: '═══════════════════════════════════════', cls: 'info' },
       { text: 'MyGenie — AI-Powered Assistant', cls: 'success' },
       { text: '═══════════════════════════════════════', cls: 'info' },
-      { text: 'Role     : Founder & CEO / Product & Security Lead', cls: '' },
-      { text: 'Co-Founders : Md Eyasin (CTO), Md Zahed Hossen (COO)', cls: '' },
+      { text: 'Role     : AI, Product & Security Contributor', cls: '' },
       { text: '', cls: '' },
       { text: 'Vision   : Empower South Asian small businesses', cls: 'muted' },
       { text: '           with a secure, Bangla-first AI assistant.', cls: 'muted' },
@@ -1787,7 +1786,7 @@
 
     whoami: () => [
       { text: 'md_iftiur_hossen_riyad', cls: 'success' },
-      { text: 'Cyber Security Engineer · Founder · Poet', cls: 'muted' },
+      { text: 'Cyber Security Engineer · Student · Poet', cls: 'muted' },
     ],
 
     'contact --send': () => {
